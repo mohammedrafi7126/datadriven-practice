@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-12-28 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-12-28 |
 
 <!-- datadriven:index:end -->
