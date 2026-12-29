@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-12-29 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-12-29 |
 | [Fast Company](./practice/sql/fast-company) | SQL | Easy | 2026-12-29 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-12-29 |

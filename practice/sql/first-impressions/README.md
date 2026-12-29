@@ -1,0 +1,18 @@
+# First Impressions
+
+*Shoppers never see the fourth letter*
+
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/first_impressions)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-12-29 |
+| Accepted | on the first submission |
+| Time | 8 min |
+| Hints | 1 hint |
+| Query complexity | O(n), the optimum is O(n log n) |
+| Concepts | Query Basics, Substrings |
+
+The accepted solution is in [`solution.sql`](./solution.sql).
