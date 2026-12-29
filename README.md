@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Fast Company](./practice/sql/fast-company) | SQL | Easy | 2026-12-29 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-12-29 |
 | [Same Call Twice](./practice/sql/same-call-twice) | SQL | Medium | 2026-12-29 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-12-29 |
