@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-12-29 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-12-29 |
 | [Nobody's Byline](./practice/sql/nobody-s-byline) | SQL | Easy | 2026-12-29 |
 | [Who Holds a Key](./practice/sql/who-holds-a-key) | SQL | Easy | 2026-12-29 |
