@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Same Call Twice](./practice/sql/same-call-twice) | SQL | Medium | 2026-12-29 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-12-29 |
 | [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-29 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-29 |
