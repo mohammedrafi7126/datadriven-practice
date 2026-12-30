@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-12-30 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-30 |
 | [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-12-30 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-30 |
