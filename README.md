@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-30 |
 | [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-12-30 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-30 |
 | [The All Clear](./practice/sql/the-all-clear) | SQL | Easy | 2026-12-30 |
