@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The All Clear](./practice/sql/the-all-clear) | SQL | Easy | 2026-12-30 |
 | [The Longest Wait](./practice/sql/the-longest-wait) | SQL | Easy | 2026-12-30 |
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Easy | 2026-12-30 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-12-29 |
