@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-12-30 |
 | [Under Observation](./practice/sql/under-observation) | SQL | Medium | 2026-12-30 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-12-30 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-30 |
