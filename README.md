@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-12-31 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-30 |
 | [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-12-30 |
 | [Under Observation](./practice/sql/under-observation) | SQL | Medium | 2026-12-30 |
