@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-12-31 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-12-31 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-31 |
 | [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-12-31 |
