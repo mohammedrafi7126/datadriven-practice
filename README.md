@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Crowd of One](./practice/sql/a-crowd-of-one) | SQL | Medium | 2026-12-31 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-31 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-12-31 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-30 |
