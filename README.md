@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-31 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-12-31 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-31 |
 | [A Crowd of One](./practice/sql/a-crowd-of-one) | SQL | Medium | 2026-12-31 |
