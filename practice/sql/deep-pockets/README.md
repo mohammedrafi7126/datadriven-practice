@@ -1,0 +1,18 @@
+# Deep Pockets
+
+*Meet the customers who bankrolled March*
+
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/deep_pockets)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2027-01-01 |
+| Accepted | on the first submission |
+| Time | 10 min |
+| Hints | 1 hint |
+| Query complexity | O(n), optimal |
+| Concepts | Grouping, Query Basics, Sums & Averages, Filtering |
+
+The accepted solution is in [`solution.sql`](./solution.sql).
