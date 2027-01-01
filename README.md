@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2027-01-01 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2027-01-01 |
 | [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2027-01-01 |
 | [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2027-01-01 |
