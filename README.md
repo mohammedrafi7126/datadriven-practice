@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Good Stuff](./practice/sql/the-good-stuff) | SQL | Easy | 2027-01-01 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2027-01-01 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-12-31 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-12-31 |

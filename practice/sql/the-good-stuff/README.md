@@ -1,0 +1,18 @@
+# The Good Stuff
+
+*Everyone recommends what nobody can buy*
+
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_good_stuff)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2027-01-01 |
+| Accepted | on the first submission |
+| Time | 20 min |
+| Hints | none |
+| Query complexity | O(n), optimal |
+| Concepts | Query Basics, Sums & Averages |
+
+The accepted solution is in [`solution.sql`](./solution.sql).
