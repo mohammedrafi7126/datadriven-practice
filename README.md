@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Half the Crowd](./practice/sql/half-the-crowd) | SQL | Easy | 2027-01-01 |
 | [Morning Noise](./practice/sql/morning-noise) | SQL | Easy | 2027-01-01 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2027-01-01 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2027-01-01 |
