@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2027-01-01 |
 | [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2027-01-01 |
 | [The Good Stuff](./practice/sql/the-good-stuff) | SQL | Easy | 2027-01-01 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2027-01-01 |
