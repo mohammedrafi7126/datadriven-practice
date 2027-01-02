@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Beyond Words and Pictures](./practice/sql/beyond-words-and-pictures) | SQL | Medium | 2027-01-02 |
 | [Every Last Worker](./practice/sql/every-last-worker) | SQL | Medium | 2027-01-02 |
 | [Half the Crowd](./practice/sql/half-the-crowd) | SQL | Easy | 2027-01-01 |
 | [Morning Noise](./practice/sql/morning-noise) | SQL | Easy | 2027-01-01 |
