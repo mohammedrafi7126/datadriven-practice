@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Before They Go](./practice/sql/before-they-go) | SQL | Easy | 2027-01-02 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2027-01-02 |
 | [Stay a While](./practice/sql/stay-a-while) | SQL | Medium | 2027-01-02 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2027-01-02 |
