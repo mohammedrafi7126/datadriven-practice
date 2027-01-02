@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/quick_marmot_5740), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Stay a While](./practice/sql/stay-a-while) | SQL | Medium | 2027-01-02 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2027-01-02 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2027-01-02 |
 | [Personal Worst](./practice/sql/personal-worst) | SQL | Medium | 2027-01-02 |
